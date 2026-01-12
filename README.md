@@ -66,4 +66,5 @@ Aspiring Data Analyst | Power BI | SQL | Python | HR Analytics
 
 
 Add screenshots section
+https://github.com/Sandesh3087/HR-Dashboard/blob/main/HR%20DashBoard%20Screenshot.png
 
